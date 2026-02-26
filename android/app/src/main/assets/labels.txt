@@ -1,0 +1,9 @@
+container
+pallet
+position
+red_locked
+red_unlocked
+t-shape_locked
+t-shape_unlocked
+yellow_locked
+yellow_unlocked

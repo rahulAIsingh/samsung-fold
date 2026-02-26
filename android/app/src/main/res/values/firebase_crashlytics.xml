@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Enables Crashlytics collection in debug builds -->
+    <bool name="firebase_crashlytics_collection_enabled">true</bool>
+    <bool name="firebase_crashlytics_debug_enabled">true</bool>
+</resources>

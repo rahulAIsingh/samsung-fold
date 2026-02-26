@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014442871827",
+    "project_id": "wfs-ereadback-hhd",
+    "storage_bucket": "wfs-ereadback-hhd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014442871827:android:7187f0564c2206a8c843e6",
+        "android_client_info": {
+          "package_name": "com.ereadback.wfs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_SfHBTR8vvVk3FTDuKW80yoRkz9PZ9DQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
